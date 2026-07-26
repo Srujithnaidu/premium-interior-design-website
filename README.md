@@ -105,8 +105,7 @@ As I continue learning, I plan to enhance this website by adding:
 
 Learning Python Full Stack Development
 
-- 💼 LinkedIn: https://www.linkedin.com/in/your-linkedin-profile/
-- 🐙 GitHub: https://github.com/yourusername
+- 💼 LinkedIn: https://www.linkedin.com/in/srujithg
 
 ---
 
